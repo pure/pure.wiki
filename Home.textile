@@ -20,7 +20,7 @@ h3. Links
 * "*{color:red}Download*":http://github.com/pure/pure/downloads/master
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]
-* [[Tips]]</div>
+* [[*{color:red}Tips*]]</div>
 
 <div style="clear:left">
 
