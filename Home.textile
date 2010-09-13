@@ -20,7 +20,7 @@ The auto-rendering capabilities or PURE are shown here.<br />By following some c
 
 h2. Get more control with Directives
 
-If you want to achieve true unobtrusivity, or need full control over the transformation, directives are for you.
+If you want to achieve true unobtrusivity, or need full control over the transformation, directives are here for you.
 * What is a directive?
 * Type of directive: string, array, function
 * The <- notation
