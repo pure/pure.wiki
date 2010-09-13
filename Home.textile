@@ -11,7 +11,7 @@ h2. About PURE
 * "Support":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]
 
-h2. Auto-pilot mode: match the data and the HTML automatically
+h2. Get started with some simple examples
 
 * Basic - hello who?
 * Iteration
