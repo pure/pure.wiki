@@ -1,13 +1,14 @@
 <h2>PURE Unobtrusive Rendering Engine for HTML</h2>
 
 <h3>Quick Links</h3>
+
 PURE Website: <a href="http://beebole.com/pure/">http://beebole.com/pure/</a><br />
 Getting Started: <a href="http://beebole.com/pure/getting_started.html">http://beebole.com/pure/getting_started.html</a><br />
 News: <a href="http://beebole.com/blog/">http://beebole.com/blog/</a><br />
 Download page: <a href="http://code.google.com/p/pure/downloads/list">http://code.google.com/p/pure/downloads/list</a><br />
 Technical documentation: <a href="http://code.google.com/p/pure/w/list">http://code.google.com/p/pure/w/list</a><br />
 
-<h3>HIGHLIGHTS</h3>
+<h3>What is PURE about?</h3>
 <ul><li>Build and render your templates with HTML, CSS and JavaScript, nothing else.</li>
 <li>Unobtrusive, the HTML remains absolutely untouched.</li>
 <li>As a result, any part of your HTML document can become a template.</li>
