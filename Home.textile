@@ -4,7 +4,7 @@ h1. PURE Unbobtrusive Rendering Engine
 
 h2. About PURE
 
-* What is PURE and why?
+* [[What is PURE and why?]]
 * Links 
 ** news
 ** discussion group
