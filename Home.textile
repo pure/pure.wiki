@@ -2,7 +2,7 @@ h1()>{color:red}. Under Heavy Construction... Right Now!
 
 h1. PURE Unbobtrusive Rendering Engine
 
-<div><div style="float:left;width:70%">
+<div style="float:left;width:70%">
 We needed a simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data.<br />
 Then we wanted a <b>total separation between the representation and the logic</b> (HTML and Javascript).<br />
 <p>So we started PURE, standing for <b>P</b>ure <b>U</b>nobtrusive <b>R</b>endering <b>E</b>ngine.<br />
@@ -18,9 +18,13 @@ h3. Links
 * "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
 * "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
-* [[Project Team]]</div></div>
+* [[Project Team]]</div>
+
+<div style="clear:left">
 
 h2. Get started with some examples
+
+</div>
 
 The auto-rendering capabilities or PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
 * [[Basic - Hello Who?]]
