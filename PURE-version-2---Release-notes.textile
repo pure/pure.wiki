@@ -9,7 +9,7 @@
 * Added support for dojo, Sly and standalone mode(dojo, domAssistant, jQuery, Mootools, Prototype, Sizzle and Sly are ok)
 * All nested loops levels available within a function directive
 * Nested directives makes the code more natural and easier to maintain
-* Total code review (Thanks Rog Peppe for the jump in functional JS)
+* And last but not least, a total code review (Thanks Rog Peppe for the jump in functional JS)
 
 <h2>Some sad news...</h2>
 
