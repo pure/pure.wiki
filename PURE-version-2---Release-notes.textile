@@ -33,16 +33,21 @@ i.e: If we have an li element with a class class="my-list"
 </code>
 
 The directive:
+
 <code>
 'li[class]':function(arg){
     return arg.pos % 2 === 0 ? 'even' : 'odd';
 }
 </code>
+
 Gives in version 1:
+
 <code>
 class="my-list odd"
 </code>
+
 And in version 2:
+
 <code>
 class="my-listodd"
 </code>
