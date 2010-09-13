@@ -22,21 +22,21 @@ The upgrade can be a little boring but not traumatic. We have set ourselves as t
 
 <h3>Loops with directive</h3>
 A loop in version 1 was like:
-<pre><code>'td.magnesiaField': 'field <- fields',
-'td.magnesiaField input[class]': 'field_#{name}'</code></pre>
+<pre><code>'td': 'field <- fields',
+'td input[value]': 'field.name'</code></pre>
 
 The same loop in version 2 looks like:
-<pre><code>'td.magnesiaField':{
+<pre><code>'td':{
     'field <- fields':{
-        'input[class]': 'field_#{name}'
+        'input[value]': 'field.name'
     }
 }</code></pre><i>As a side effect, you need to review your selectors within a loop as they are now nested.<br />As above,  'td.magnesiaField input[class]' becomes 'input[class]'</i>
 
 <br />
 Another example in version 1:
-<pre><code>'th.magnesiaField': ['field <- fields', 'field']</code></pre>
+<pre><code>'th': ['field <- fields', 'field']</code></pre>
 Looks in version 2 like:
-<pre><code>'th.magnesiaField':{
+<pre><code>'th':{
     'field <- fields':{
         '.' : 'field'
     }
