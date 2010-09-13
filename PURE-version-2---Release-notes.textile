@@ -89,9 +89,9 @@ The directive must be now:
 <br/>
 <h3>Selector syntax change for attribute</h3>
 
-The notation to select an attribute was in version 1 i.e: 'a[href]': ...
+In version 1, the notation to select an attribute was for instance 'a[href]' : ...
 
-The new notation is 'a@href'
+The new notation is 'a@href' : ...
 
 For 2 reasons:
 * the [...] notation is used in the W3C standard selector syntax and was then impossible to use in PURE
