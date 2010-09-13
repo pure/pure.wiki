@@ -1,10 +1,4 @@
-<div style="float:right;">
-<br />
-<ul>
-<li style="color:#C00">"Download":http://github.com/pure/pure/zipball/version2
-<li style="color:#C00">"See a demo":http://beebole.com/pure/version2
-</ul>
-</div>
+<div style="float:right;"><br /><ul><li style="color:#C00">"Download":http://github.com/pure/pure/zipball/version2<li style="color:#C00">"See a demo":http://beebole.com/pure/version2</ul></div>
 <h2>Improvements of the version 2</h2>
 <br />
 
@@ -28,62 +22,46 @@ There is no more leading space added automatically to the class attribute.
 
 i.e: If we have an li element with a class class="my-list"
 
-<pre><code>
-<li class="my-list"></li>
-</code></pre>
+<pre><code><li class="my-list"></li></code></pre>
 
 The directive:
 
-<code>
-'li[class]':function(arg){
+<pre><code>'li[class]':function(arg){
     return arg.pos % 2 === 0 ? 'even' : 'odd';
-}
-</code>
+}</code></pre>
 
 Gives in version 1:
 
-<code>
-class="my-list odd"
-</code>
+<pre><code>class="my-list odd"</code></pre>
 
 And in version 2:
 
-<code>
-class="my-listodd"
-</code>
+<pre><code>class="my-listodd"</code></pre>
 
 The directive must be now:
-<code>
-'li[class]':function(arg){
+<pre><code>'li[class]':function(arg){
     return arg.pos % 2 === 0 ? ' even' : ' odd';
-}
-</code>
+}</code></pre>
+
 <i>The leading space needs to be set manually by the directive.</i>
 <h3>Loops</h3>
 A loop in version 1 was like:
-<code>
-'td.magnesiaField': 'field <- fields',
-'td.magnesiaField input[class]': 'field_#{name}'
-</code>
+<pre><code>'td.magnesiaField': 'field <- fields',
+'td.magnesiaField input[class]': 'field_#{name}'</code></pre>
+
 The same loop in version 2 looks like:
-<code>
-'td.magnesiaField':{
+<pre><code>'td.magnesiaField':{
     'field <- fields':{
         'input[class]': 'field_#{name}'
     }
-}
-</code>
+}</code></pre>
 
 Another example in version 1:
-<code>
-'th.magnesiaField': ['field <- fields', 'field']  
-</code>
+<pre><code>'th.magnesiaField': ['field <- fields', 'field']</code></pre>
 Looks in version 2 like:
-<code>
-'th.magnesiaField':{
+<pre><code>'th.magnesiaField':{
     'field <- fields':{
         '.' : 'field'
     }
-}
-</code>
+}</code></pre>
 <i>The '.' notation indicate the current node</i>
