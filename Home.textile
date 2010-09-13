@@ -40,7 +40,7 @@ h2. Get more control with Directives
 If you want to achieve true unobtrusivity, or need full control over the transformation, directives are here for you.
 * [[What is a directive ?]]
 * [[The <- notation: for iteration]]
-* "The ruby like #&#123; ... &#125; notation to mix strings and variables":"/pure/pure/wikis/the-ruby-like-notation-to-mix-strings-and-variables"
+* "The ruby like #&#123; ... &#125; notation to mix strings and variables":/pure/pure/wikis/the-ruby-like-notation-to-mix-strings-and-variables
 * [[The 'context' notation]]
 * [[The + notation to append/prepend values]]
 * [[Javascript functions as directives]]
