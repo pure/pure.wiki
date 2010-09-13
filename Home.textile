@@ -109,6 +109,7 @@ If you want more control over the transformation and a total separation between 
 h1. More advanced features
 
 * [[The + notation]]: to append or prepend values
+* [[The context keyword]]
 
 <h1>COPYRIGHT</h1>
 Copyright (C) 2009 Michael Cvilic - BeeBole.  All Rights Reserved
