@@ -11,7 +11,7 @@
 * Nested directives makes the code more natural and easier to maintain
 * And last but not least, a total code review (Thanks Rog Peppe for the jump in functional JS)
 
-<h2>Some sad news...</h2>
+<h2>Non-backwards compatible Changes</h2>
 
 * no more getRuntime generation
 * not fully compatible with the previous directive notation (old code will probably break)
