@@ -5,11 +5,10 @@ h1. PURE Unbobtrusive Rendering Engine
 h2. About PURE
 
 * [[What is PURE and why?]]
-* Links 
-** "News":http://beebole.com/blog/
-** "Discussion Group":groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
-** "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
-** "Support":http://beebole.lighthouseapp.com/projects/16663-pure
+* "News":http://beebole.com/blog/
+* "Discussion Group":groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
+* "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
+* "Support":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]
 
 h2. Auto-pilot mode: match the data and the HTML automatically
@@ -45,38 +44,6 @@ h2. PURE as a Mootools, prototype,... rendering engine
 
 Please collaborate
 
-
-
-
-
-
-
-<h2>PURE Unobtrusive Rendering Engine for HTML</h2>
-
-<h3>Quick Links</h3>
-
-PURE Website: <a href="http://beebole.com/pure/" target="_blank">http://beebole.com/pure/</a><br />
-Getting Started: <a href="http://beebole.com/pure/getting_started.html" target="_blank">http://beebole.com/pure/getting_started.html</a><br />
-News: <a href="http://beebole.com/blog/" target="_blank">http://beebole.com/blog/</a><br />
-Download page: <a href="http://code.google.com/p/pure/downloads/list" target="_blank">http://code.google.com/p/pure/downloads/list</a><br />
-Technical documentation: <a href="http://code.google.com/p/pure/w/list" target="_blank">http://code.google.com/p/pure/w/list</a><br />
-
-<h3>What is PURE about?</h3>
-<ul><li>Build and render your templates with HTML, CSS and JavaScript, nothing else.</li>
-<li>Unobtrusive, the HTML remains absolutely untouched.</li>
-<li>As a result, any part of your HTML document can become a template.</li>
-<li>Fast, templates are compiled from HTML to Javascript for blazing rendering speed.</li>
-<li>Runs on the browser side.</li>
-<li>JSON data support.</li>
-<li>Can be used as a jQuery plugin.</li>
-<li>Open Source, and released under the MIT License. It means you can use it and modify it as much as you want and where you want.</li>
-</ul>
-<h3>PROJECT TEAM</h3>
-Mic Cvilic<br />
-Hughes Waroquier<br />
-Yves Hiernaux<br />
-guest: Seb Cvilic<br />
-Contact: <a href="mailto:info@beebole.com">info@beebole.com</a>
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
