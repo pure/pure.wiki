@@ -19,6 +19,7 @@ h3. Links
 * "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]</div>
+
 h2. Get started with some examples
 
 The auto-rendering capabilities or PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
