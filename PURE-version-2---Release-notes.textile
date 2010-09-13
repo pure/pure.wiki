@@ -18,7 +18,7 @@
 
 <h2>How to upgrade your existing templates / directives</h2>
 
-The upgrade can be a little boring but not traumatic. We set ourselves as the ginea pigs for the upgrade and it took us an half hour to migrate our PURE based app with 50+ templates and directives.<br />Here below are the main issues you may face while upgrading.
+The upgrade can be a little boring but not traumatic. We have set ourselves as the ginea pigs for the upgrade and it took us an half hour to migrate our PURE based app with 50+ templates and directives.<br />Here below are the main issues you may face while upgrading.
 
 <h3>Loops with directive</h3>
 A loop in version 1 was like:
