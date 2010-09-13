@@ -102,14 +102,13 @@ If you want more control over the transformation and a total separation between 
 * [[Rendering with directives]]
 * [[Iteration with directives]]
 * [[Using JS functions with directives]]
+* [[The . (dot) selector]] : to access the current node
+* [[The #{...} notation]] : to concatenate data and strings
+* [[Recursion example|Recursion example]]
 
 h1. More advanced features
 
-* [[The . (dot) selector]] : to access the current node
-* [[The #{...} notation]] : to concatenate data and strings
-* [[The + notation|The + notation]]: to append or prepend values
-* [[Recursion example|Recursion example]]
-
+* [[The + notation]]: to append or prepend values
 
 <h1>COPYRIGHT</h1>
 Copyright (C) 2009 Michael Cvilic - BeeBole.  All Rights Reserved
