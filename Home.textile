@@ -4,7 +4,7 @@ h1. PURE Unbobtrusive Rendering Engine
 
 <div style="float:left;width:75%">
 <div class="demo"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data<br /><br />
-The representation (HTML) and the logic (JS) remain <b>totally separated [[ unobtrusive|Unobtrusive? ]]</b></big>
+The representation (HTML) and the logic (JS) remain <b>totally separated [[ Unobtrusive...Really?|Unobtrusive? ]]</b></big>
 <p>To be totally unobtrusive use the method pure.render and directives. If you don't mind abusing a little the class attribute use the method autoRender</p>
 </div>
 <p>We started PURE for an internal project. As we found it was a quite new and refreshing way of building web pages, "we decided to put it open source":http://beebole.com/blog/2008/07/31/generate-html-from-a-json-without-any-template-but-html-and-javascript/.</p>
