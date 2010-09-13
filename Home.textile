@@ -8,7 +8,7 @@ h2. About PURE
 * "News":http://beebole.com/blog/
 * "Discussion Group":groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
 * "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
-* "Support":http://beebole.lighthouseapp.com/projects/16663-pure
+* "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]
 
 h2. Get started with some examples
