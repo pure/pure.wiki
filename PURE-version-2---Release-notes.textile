@@ -33,52 +33,52 @@ i.e: If we have an li element with a class class="my-list"
 </code>
 
 The directive:
-<pre>
+<code>
 'li[class]':function(arg){
     return arg.pos % 2 === 0 ? 'even' : 'odd';
 }
-</pre>
+</code>
 Gives in version 1:
-<pre>
+<code>
 class="my-list odd"
-</pre>
+</code>
 And in version 2:
-<pre>
+<code>
 class="my-listodd"
-</pre>
+</code>
 
 The directive must be now:
-<pre>
+<code>
 'li[class]':function(arg){
     return arg.pos % 2 === 0 ? ' even' : ' odd';
 }
-</pre>
+</code>
 <i>The leading space needs to be set manually by the directive.</i>
 <h3>Loops</h3>
 A loop in version 1 was like:
-<pre>
+<code>
 'td.magnesiaField': 'field <- fields',
 'td.magnesiaField input[class]': 'field_#{name}'
-</pre>
+</code>
 The same loop in version 2 looks like:
-<pre>
+<code>
 'td.magnesiaField':{
     'field <- fields':{
         'input[class]': 'field_#{name}'
     }
 }
-</pre>
+</code>
 
 Another example in version 1:
-<pre>
+<code>
 'th.magnesiaField': ['field <- fields', 'field']  
-</pre>
+</code>
 Looks in version 2 like:
-<pre>
+<code>
 'th.magnesiaField':{
     'field <- fields':{
         '.' : 'field'
     }
 }
-</pre>
+</code>
 <i>The '.' notation indicate the current node</i>
