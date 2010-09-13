@@ -66,7 +66,7 @@ The "jQuery plugin":http://plugins.jquery.com/project/PURE page.
 
 h2. PURE as a rendering engine for your JS framework
 
-If you know well DomAssistant, Dojo, Mootools, Prototype, YUI, ...<br />
+If you know well Dojo, Mootools, Prototype, YUI, ...<br />
 Please collaborate on this. Only 10 lines of codes are needed.<br />Have a look at the file pure.js and look how it was done for jQuery<br />
 All the libraries that have a selector functionality could work with PURE.
 
