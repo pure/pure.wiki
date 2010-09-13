@@ -1,4 +1,12 @@
+<div style="float:right;">
+<br />
+<ul>
+<li style="color:#C00">"Download":http://github.com/pure/pure/zipball/version2
+<li style="color:#C00">"See a demo":http://beebole.com/pure/version2
+</ul>
+</div>
 <h2>Improvements of the version 2</h2>
+<br />
 
 * ~8k when packed (35% less)
 * Plugin architecture. Extend PURE to fit your needs or use an existing plugin (ok, none available yet ;)
@@ -8,16 +16,22 @@
 * All nested loops levels available within a function directive
 * Nested directives makes the code more natural and easier to maintain
 
-<h2>Some lost features...</h2>
+<h2>Some sad news...</h2>
 
 * no more JS generation runtime string
 * not fully compatible with the previous directive notation
 
 <h2>How to upgrade your existing templates / directives</h2>
 
-<h3>Class Attribute</h3>
+<h3>Watch the [class] attribute in your directive</h3>
 There is no more leading space added automatically to the class attribute.
-i.e: li.class contains a default value class="my-list"
+
+i.e: If we have an li element with a class class="my-list"
+<pre>
+<code>
+<li class="my-list"></li>
+</code>
+</pre>
 
 The directive:
 <pre>
@@ -48,7 +62,7 @@ The directive must be now:
 }
 </code>
 </pre>
-
+<i>The leading space needs to be set manually by the directive.</i>
 <h3>Loops</h3>
 A loop in version 1 was like:
 <pre>
