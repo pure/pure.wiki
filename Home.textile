@@ -39,7 +39,7 @@ If you want to achieve true unobtrusivity, or need full control over the transfo
 * [[The <- notation: for iteration]]
 * [[The 'context' notation]]
 * [[The + notation to append/prepend values]]
-* [[Attach events to your HTML]]
+* [[ Javascript functions as directives|Attach events to your HTML ]]
 * [[Call your template recursively]]
 
 h2. PURE Methods
