@@ -4,7 +4,7 @@ h1. PURE Unbobtrusive Rendering Engine
 
 <div style="float:left;width:75%">
 <div class="demo"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data<br /><br />
-The representation(HTML) and the logic(JS) are <b>totally separated</b></big></div>
+The representation(HTML) and the logic(JS) remain <b>totally separated</b></big></div>
 <p>We started PURE for an internal project. As we found it was a quite new and refreshing way of building web pages, "we decided to put it open source":http://beebole.com/blog/2008/07/31/generate-html-from-a-json-without-any-template-but-html-and-javascript/.</p>
 If you get data as JSON services and want to render your HTML on the browser, PURE will certainly help you.<br /><br />
 "Some more information here...":http://github.com/pure/pure/wikis/what-is-pure-and-why
