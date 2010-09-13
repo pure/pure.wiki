@@ -28,9 +28,9 @@ There is no more leading space added automatically to the class attribute.
 
 i.e: If we have an li element with a class class="my-list"
 
-<code>
+<code><pre>
 <li class="my-list"></li>
-</code>
+<pre></code>
 
 The directive:
 
