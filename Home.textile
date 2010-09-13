@@ -2,11 +2,11 @@
 
 <h3>Quick Links</h3>
 
-PURE Website: <a href="http://beebole.com/pure/">http://beebole.com/pure/</a><br />
-Getting Started: <a href="http://beebole.com/pure/getting_started.html">http://beebole.com/pure/getting_started.html</a><br />
-News: <a href="http://beebole.com/blog/">http://beebole.com/blog/</a><br />
-Download page: <a href="http://code.google.com/p/pure/downloads/list">http://code.google.com/p/pure/downloads/list</a><br />
-Technical documentation: <a href="http://code.google.com/p/pure/w/list">http://code.google.com/p/pure/w/list</a><br />
+PURE Website: <a href="http://beebole.com/pure/" target="_blank">http://beebole.com/pure/</a><br />
+Getting Started: <a href="http://beebole.com/pure/getting_started.html" target="_blank">http://beebole.com/pure/getting_started.html</a><br />
+News: <a href="http://beebole.com/blog/" target="_blank">http://beebole.com/blog/</a><br />
+Download page: <a href="http://code.google.com/p/pure/downloads/list" target="_blank">http://code.google.com/p/pure/downloads/list</a><br />
+Technical documentation: <a href="http://code.google.com/p/pure/w/list" target="_blank">http://code.google.com/p/pure/w/list</a><br />
 
 <h3>What is PURE about?</h3>
 <ul><li>Build and render your templates with HTML, CSS and JavaScript, nothing else.</li>
