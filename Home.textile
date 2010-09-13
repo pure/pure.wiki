@@ -2,8 +2,8 @@ h1()>{color:red}. Under Heavy Construction... Right Now!
 
 h1. PURE Unbobtrusive Rendering Engine
 
-To build web apps, we needed a simple and ultra-fast templating tool to generate HTML from JSON data.<br />
-Then we wanted the representation and the logic to be totally separated (HTML and Javascript).<br />
+To build web apps, we needed a simple and <big>ultra-fast</big> templating tool to generate <big>HTML from JSON</big> data.<br />
+Then we wanted a <big>total separation between the representation and the logic</big> (HTML and Javascript).<br />
 <p>So we started PURE, standing for <b>P</b>ure <b>U</b>nobtrusive <b>R</b>endering <b>E</b>ngine.<br />
 As we found it was a quite new and refreshing way of building web pages, "we decided to put it open source":http://beebole.com/blog/2008/07/31/generate-html-from-a-json-without-any-template-but-html-and-javascript/.</p>
 If you get data as JSON services and want to render your HTML on the browser, PURE will certainly help you.<br /><br />
