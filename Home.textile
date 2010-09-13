@@ -19,7 +19,8 @@ h3. Links
 * "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
 * "*{color:red}Download*":http://github.com/pure/pure/downloads/master
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
-* [[Project Team]]</div>
+* [[Project Team]]
+* [[Tips, FAQ, ...]]</div>
 
 <div style="clear:left">
 
