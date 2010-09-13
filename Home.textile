@@ -23,7 +23,7 @@ Mic Cvilic<br />
 Hughes Waroquier<br />
 Yves Hiernaux<br />
 guest: Seb Cvilic<br />
-Contact: <a href="mailto://info@beebole.com">info@beebole.com</a>
+Contact: <a href="mailto:info@beebole.com">info@beebole.com</a>
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
