@@ -3,7 +3,7 @@ h1. PURE Unbobtrusive Rendering Engine
 <div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data ( "Why ?":http://github.com/pure/pure/wikis/what-is-pure-and-why )
 
 The representation (HTML) and the logic (JS) remain <b>totally separated</b> ( "really?":http://wiki.github.com/pure/pure/what-is-pure-and-why )</big></div>
-<div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;margin:1em 0 1em; font-size:1.6em;text-align:center;"><a style="color:#090" href="http://beebole.com/pure/version2">See a demo</a></div>
+<div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;margin:.5em 0 1em; font-size:1.6em;text-align:center;"><a style="color:#090" href="http://beebole.com/pure/version2">See a demo</a></div>
 
 h1. Get Started
 
@@ -91,20 +91,24 @@ h3. Automatic mode
 
 By following some conventions with the CLASS attribute, PURE matches the HTML and the data automatically.<br />
 
-# [[Auto - Rendering]]
-# [[Auto - Iteration]]
-# [[Auto - Attributes]]
+* [[Auto - Rendering]]
+* [[Auto - Iteration]]
+* [[Auto - Attributes]]
 
 h3. Manual mode, using directives
 
 If you want more control over the transformation and a total separation between the HTML and JS, use [[directives|What is a directive]].
 
-# [[Rendering with directives]]
-# [[Iteration with directives]]
-# [[ Using JS functions with directives|Using JS functions with directives ]]
+* [[Rendering with directives]]
+* [[Iteration with directives]]
+* [[ Using JS functions with directives|Using JS functions with directives ]]
 
-h1. Complete API description
-<p>&nbsp;</p>
+h1. More advanced features
+
+* [[The . (dot) notation]] : to access the current node
+* [[The #{...} notation]] : to concatenate data and strings
+* [[The + notation]]: to append or prepend values
+* [[Recursion example]]
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2009 Michael Cvilic - BeeBole.  All Rights Reserved
