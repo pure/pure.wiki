@@ -1,3 +1,49 @@
+h1()>{color:red}. Under Heavy Construction... Right Now!
+
+h1. PURE Unbobtrusive Rendering Engine
+h2. About PURE
+* What is PURE and why?
+* Links 
+** news
+** discussion group
+** download
+** support
+* Project Team
+
+h2. Auto-pilot mode: match the data and the HTML automatically
+* Basic - hello who?
+* Iteration
+* Attributes
+
+h2. Get more control with Directives
+* What is a directive?
+* Type of directive: string, array, function
+* The <- notation
+* The 'context' keyword
+* attach events
+* append/prepend with the + notation
+
+h2. PURE Methods
+* pure.autoRender(html, context, [ directive ] ) -> return an html string
+* pure.render(html, context, directive) -> return html string
+* pure.map(directive, html, noClone) -> return html node with pure:abc attributes
+* pure.compile(html, fName, context, noEval) -> return the js source, and build the $p.$f [ fName ] function
+
+h2. PURE as a jQuery plugin
+* $(...).autoRender(context [ , directives, template ] )
+* $(...).render(context, directives)
+* $(...).compile(fName, directives)
+* $(...).$pMap(directives, html)
+
+h2. PURE as a Mootools, prototype,... rendering engine
+Please collaborate
+
+
+
+
+
+
+
 <h2>PURE Unobtrusive Rendering Engine for HTML</h2>
 
 <h3>Quick Links</h3>
