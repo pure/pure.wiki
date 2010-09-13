@@ -65,3 +65,8 @@ Looks in version 2 like:
     }
 }</code></pre>
 <i>The '.' notation indicate the current node</i>
+
+<h3>When using $p.compile</h3>
+$p.compile was saving a function in $p.compiledFunctions[templateName].compiled
+
+Now $p.compile returns a function you choose to store or not.
