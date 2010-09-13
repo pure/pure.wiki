@@ -1,0 +1,87 @@
+<h2>Improvements of the version 2</h2>
+
+* ~8k when packed (35% less)
+* Plugin architecture. Extend PURE to fit your needs or use an existing plugin (ok, none available yet ;)
+* No more inside eval / new Function(...). Less possible side effects
+* more verbose error checks for easier debugging of templates and directive
+* Added support for dojo, Sly and standalone mode(dojo, domAssistant, jQuery, Mootools, Prototype, Sizzle and Sly are ok)
+* All nested loops levels available within a function directive
+* Nested directives makes the code more natural and easier to maintain
+
+<h2>Some lost features...</h2>
+
+* no more JS generation runtime string
+* not fully compatible with the previous directive notation
+
+<h2>How to upgrade your existing templates / directives</h2>
+
+<h3>Class Attribute</h3>
+There is no more leading space added automatically to the class attribute.
+i.e: li.class contains a default value class="my-list"
+
+The directive:
+<pre>
+<code>
+'li[class]':function(arg){
+    return arg.pos % 2 === 0 ? 'even' : 'odd';
+}
+</code>
+</pre>
+Gives in version 1:
+<pre>
+<code>
+class="my-list odd"
+</code>
+</pre>
+And in version 2:
+<pre>
+<code>
+class="my-listodd"
+</code>
+</pre>
+
+The directive must be now:
+<pre>
+<code>
+'li[class]':function(arg){
+    return arg.pos % 2 === 0 ? ' even' : ' odd';
+}
+</code>
+</pre>
+
+<h3>Loops</h3>
+A loop in version 1 was like:
+<pre>
+<code>
+'td.magnesiaField': 'field <- fields',
+'td.magnesiaField input[class]': 'field_#{name}'
+</code>
+</pre>
+The same loop in version 2 looks like:
+<pre>
+<code>
+'td.magnesiaField':{
+    'field <- fields':{
+        'input[class]': 'field_#{name}'
+    }
+}
+</code>
+</pre>
+
+Another example in version 1:
+<pre>
+<code>
+'th.magnesiaField': ['field <- fields', 'field']  
+</code>
+</pre>
+Looks in version 2 like:
+<pre>
+<code>
+'th.magnesiaField':{
+    'field <- fields':{
+        '.' : 'field'
+    }
+}
+</code>
+</pre>
+<i>The '.' notation indicate the current node</i>
