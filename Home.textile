@@ -101,7 +101,7 @@ If you want more control over the transformation and a total separation between 
 
 * [[Rendering with directives]]
 * [[Iteration with directives]]
-* [[ Using JS functions with directives|Using JS functions with directives ]]
+* [[Using JS functions with directives]]
 
 h1. More advanced features
 
