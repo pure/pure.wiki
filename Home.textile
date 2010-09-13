@@ -24,7 +24,7 @@ If you want to achieve true unobtrusivity, or need full control over the transfo
 * What is a directive?
 * Type of directive: string, array, function
 * The <- notation
-* [[The 'context' keyword]]
+* [[The context keyword]]
 * attach events
 * append/prepend with the + notation
 
