@@ -29,7 +29,7 @@ h3. Links
 * "News":http://beebole.com/blog/category/pure/
 * "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
 * "*{color:red}Download*":http://github.com/pure/pure/zipball/master
-* "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
+* "Bug reports":http://github.com/pure/pure/issues
 * [[Project Team]]
 * [[ *{color:red}Tips*|Tips ]]</div>
 
