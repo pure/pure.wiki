@@ -85,9 +85,9 @@ The directive must be now:
 
 <i>The leading space needs to be set manually by the directive.</i>
 
-h3. What's coming?
+h3. What's next?
 
-No new functionality will be added to the version 1 anymore (serious bugs will be corrected if they occur)
+New features will be implemented in version 2 only.<br />Only serious bugs will be corrected in version 1 if they occur.
 
 In the coming weeks the wiki pages will be updated with a new documentation.<br />
 And the version2 branch will become the master branch.
