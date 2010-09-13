@@ -106,7 +106,7 @@ If you want more control over the transformation and a total separation between 
 h1. More advanced features
 
 * [[The . (dot) selector]] : to access the current node
-* [[The #{...} notation]] : to concatenate data and strings
+* [[The #{...} notation|The #{...} notation]] : to concatenate data and strings
 * [[The + notation]]: to append or prepend values
 * [[Recursion example]]
 
