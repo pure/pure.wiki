@@ -54,11 +54,13 @@ For 2 reasons:
 * the [...] notation is used in the W3C standard selector syntax and was then impossible to use in PURE
 * it is now the same as the autoRender notation 
 
-<i>Note:<br/>
-Here is the regexp and the replacer string I used in my text editor to make the change to our app. HTH.<br/>
+<i>Notes:<br/>
+<ul><li>Here is the regexp and the replacer string I used in my text editor to make the change to our app. HTH.<br/>
 <b>find</b> :  (\[([^\]\n]+)\])(\+)?(\'|\") <br/>
 <b>replace by</b>: @$2$3$4</i>
-
+</li>
+<li>In a loop, to select an attribute of the current node, the syntax is : '.@href' : ...
+</li></ul>
 <br/>
 <h3>The $p.compile function does not store anymore the compiled function</h3>
 
