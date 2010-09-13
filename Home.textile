@@ -19,6 +19,7 @@ h3. Links
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]</div>
 
+<div style="clear:left">
 
 <p>&nbsp;</p>
 
