@@ -2,15 +2,6 @@ h1()>{color:red}. Under Heavy Construction... Right Now!
 
 h1. PURE Unbobtrusive Rendering Engine
 
-h2. About PURE
-
-* [[What is PURE and why?]]
-* "News":http://beebole.com/blog/
-* "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
-* "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
-* "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
-* [[Project Team]]
-
 h2. Get started with some examples
 
 The auto-rendering capabilities or PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
@@ -46,6 +37,14 @@ h2. PURE as a Mootools, prototype,... rendering engine
 
 Please collaborate
 
+h2. Links
+
+* [[What is PURE and why?]]
+* "News":http://beebole.com/blog/
+* "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
+* "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
+* "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
+* [[Project Team]]
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
