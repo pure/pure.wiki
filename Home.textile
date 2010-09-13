@@ -15,7 +15,7 @@ h2. Get started with some examples
 
 * [[Basic - Hello Who?]]
 * [[Iteration]]
-* [[Attributes]]
+* [[Iteration and Attributes]]
 
 h2. Get more control with Directives
 
