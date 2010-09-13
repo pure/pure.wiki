@@ -108,7 +108,7 @@ h1. More advanced features
 * [[The . (dot) selector]] : to access the current node
 * [[The #{...} notation]] : to concatenate data and strings
 * [[The + notation]]: to append or prepend values
-* [[Recursion example]]
+* [[Recursion example|Recursion example]]
 
 
 <h1>COPYRIGHT</h1>
