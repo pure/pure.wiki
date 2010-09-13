@@ -86,6 +86,6 @@ Any library that has selector functionality could work with PURE.
 <p>&nbsp;</p>
 
 <h3>COPYRIGHT</h3>
-Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
+Copyright (C) 2009 Michael Cvilic - BeeBole.  All Rights Reserved
 
 PURE is an Open Source Software. You can use, redistribute  and/or modify it under the terms of the MIT Licence.
