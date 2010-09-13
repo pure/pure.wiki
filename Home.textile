@@ -1,14 +1,21 @@
 h1()>{color:red}. Under Heavy Construction... Right Now!
 
 h1. PURE Unbobtrusive Rendering Engine
-
+<table style="border-collapse:collapse;border:none;padding:5px"><tr><td>
 We needed a simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data.<br />
 Then we wanted a <b>total separation between the representation and the logic</b> (HTML and Javascript).<br />
 <p>So we started PURE, standing for <b>P</b>ure <b>U</b>nobtrusive <b>R</b>endering <b>E</b>ngine.<br />
 As we found it was a quite new and refreshing way of building web pages, "we decided to put it open source":http://beebole.com/blog/2008/07/31/generate-html-from-a-json-without-any-template-but-html-and-javascript/.</p>
 If you get data as JSON services and want to render your HTML on the browser, PURE will certainly help you.<br /><br />
 "Some more information here...":http://github.com/pure/pure/wikis/what-is-pure-and-why
+</td><td>h3. Links
 
+* [[What is PURE and why?]]
+* "News":http://beebole.com/blog/
+* "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
+* "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
+* "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
+* [[Project Team]]</td></tr></table>
 h2. Get started with some examples
 
 The auto-rendering capabilities or PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
@@ -43,15 +50,6 @@ h2. PURE as a jQuery plugin
 h2. PURE as a Mootools, prototype,... rendering engine
 
 Please collaborate
-
-h2. Links
-
-* [[What is PURE and why?]]
-* "News":http://beebole.com/blog/
-* "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
-* "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
-* "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
-* [[Project Team]]
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
