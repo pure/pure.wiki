@@ -1,0 +1,6 @@
+h3. revision 2.18
+
+* *autoRender*: When using an attribute notation, clean the class from the "@att" value (i.e: val@href becomes val)
+* *autoRender*: When looping on a node, it was not possible to assign its node value. The following val@nodeValue will put the value of 'val' to the node value.
+* *autoRender*: Fix an error introduced in 2.17
+* *autoRender*: remove the check if directive is a function, as autoRender compile each time the template
