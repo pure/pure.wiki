@@ -1,6 +1,20 @@
+<link rel="stylesheet" title="Sunburst" href="http://code.riiv.net/assets/styles/sunburst.css">
+
 <h2>PURE Unobtrusive Rendering Engine for HTML</h2>
 
 <h3>Quick Links</h3>
+
+<pre>
+
+<code class="html">&lt;div id="contact"&gt;
+    &lt;div class="name"&gt;My Name&lt;/div&gt;
+    &lt;div class="address"&gt;My Address&lt;/div&gt;
+    &lt;div class="country"&gt;Unknown Country&lt;/div&gt;
+
+&lt;/div&gt;
+</code></pre>
+<pre>
+
 
 PURE Website: <a href="http://beebole.com/pure/" target="_blank">http://beebole.com/pure/</a><br />
 Getting Started: <a href="http://beebole.com/pure/getting_started.html" target="_blank">http://beebole.com/pure/getting_started.html</a><br />
