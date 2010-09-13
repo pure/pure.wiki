@@ -18,6 +18,33 @@
 
 <h2>How to upgrade your existing templates / directives</h2>
 
+<h3>Loops</h3>
+A loop in version 1 was like:
+<pre><code>'td.magnesiaField': 'field <- fields',
+'td.magnesiaField input[class]': 'field_#{name}'</code></pre>
+
+The same loop in version 2 looks like:
+<pre><code>'td.magnesiaField':{
+    'field <- fields':{
+        'input[class]': 'field_#{name}'
+    }
+}</code></pre>
+
+Another example in version 1:
+<pre><code>'th.magnesiaField': ['field <- fields', 'field']</code></pre>
+Looks in version 2 like:
+<pre><code>'th.magnesiaField':{
+    'field <- fields':{
+        '.' : 'field'
+    }
+}</code></pre>
+<i>The '.' notation indicate the current node</i>
+
+<h3>The $p.compile function does not store anymore the compiled function</h3>
+$p.compile was saving a function in $p.compiledFunctions[templateName].compiled
+
+Now $p.compile returns the JS function that represent your HTML compiled. Then you can choose to store or not the way you want.
+
 <h3>Watch the [class] attribute in your directive</h3>
 There is no more leading space added automatically to the class attribute.
 
@@ -45,29 +72,3 @@ The directive must be now:
 }</code></pre>
 
 <i>The leading space needs to be set manually by the directive.</i>
-<h3>Loops</h3>
-A loop in version 1 was like:
-<pre><code>'td.magnesiaField': 'field <- fields',
-'td.magnesiaField input[class]': 'field_#{name}'</code></pre>
-
-The same loop in version 2 looks like:
-<pre><code>'td.magnesiaField':{
-    'field <- fields':{
-        'input[class]': 'field_#{name}'
-    }
-}</code></pre>
-
-Another example in version 1:
-<pre><code>'th.magnesiaField': ['field <- fields', 'field']</code></pre>
-Looks in version 2 like:
-<pre><code>'th.magnesiaField':{
-    'field <- fields':{
-        '.' : 'field'
-    }
-}</code></pre>
-<i>The '.' notation indicate the current node</i>
-
-<h3>When using $p.compile</h3>
-$p.compile was saving a function in $p.compiledFunctions[templateName].compiled
-
-Now $p.compile returns a function you choose to store or not.
