@@ -70,4 +70,4 @@ All the libraries that have a selector functionality could work with PURE.
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
 
-PURE is an Open Source Software. You can redistribute  and/or modify it under the terms of the MIT Licence.
+PURE is an Open Source Software. You can use, redistribute  and/or modify it under the terms of the MIT Licence.
