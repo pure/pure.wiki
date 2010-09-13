@@ -1,4 +1,4 @@
-h1()>{color:red}. Under Heavy Construction... Right Now!
+<link rel="stylesheet" href="http://beebole.com/pure/gitHubWiki/docs/css/white.css">
 
 h1. PURE Unbobtrusive Rendering Engine
 
