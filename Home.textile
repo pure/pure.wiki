@@ -1,29 +1,32 @@
 <h2>PURE Unobtrusive Rendering Engine for HTML</h2>
 
-PURE home page   : <a href="http://beebole.com/pure/">http://beebole.com/pure</a><br />
-Blog    : <a href="http://beebole.com/blog/">http://beebole.com/blog</a><br />
-
-Learn how to use it with simple examples: <a href="http://beebole.com/pure/getting_started.html">http://beebole.com/pure/getting_started.html</a><br />
+<h3>Quick Links</h3>
+PURE Website: <a href="http://beebole.com/pure/">http://beebole.com/pure/</a><br />
+Getting Started: <a href="http://beebole.com/pure/getting_started.html">http://beebole.com/pure/getting_started.html</a><br />
+News: <a href="http://beebole.com/blog/">http://beebole.com/blog/</a><br />
+Download page: <a href="http://code.google.com/p/pure/downloads/list">http://code.google.com/p/pure/downloads/list</a><br />
+Technical documentation: <a href="http://code.google.com/p/pure/w/list">http://code.google.com/p/pure/w/list</a><br />
 
 <h3>HIGHLIGHTS</h3>
-*  Build and render your templates with HTML, CSS and JavaScript, nothing else.
-* Unobtrusive, the HTML remains absolutely untouched.
-* As a result, any part of your HTML document can become a template.
-* Fast, templates are compiled from HTML to Javascript for blazing rendering speed.
-* Runs on the browser side.
-* JSON data support.
-* Can be used as a jQuery plugin.
-* Open Source, and released under the MIT License. It means you can use it and
-   modify it as much as you want and where you want.
+ *  Build and render your templates with HTML, CSS and JavaScript, nothing else.
+ * Unobtrusive, the HTML remains absolutely untouched.
+ * As a result, any part of your HTML document can become a template.
+ * Fast, templates are compiled from HTML to Javascript for blazing rendering speed.
+ * Runs on the browser side.
+ * JSON data support.
+ * Can be used as a jQuery plugin.
+ * Open Source, and released under the MIT License. It means you can use it and modify it as much as you want and where you want.
 
 <h3>PROJECT TEAM - info@beebole.com</h3>
-Mic Cvilic 
+Mic Cvilic
+
 Hughes Waroquier
+
 Yves Hiernaux
+
 guest: Seb Cvilic 
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
 
-PURE is an Open Source Software. You can redistribute 
-and/or modify it under the terms of the MIT Licence.
+PURE is an Open Source Software. You can redistribute  and/or modify it under the terms of the MIT Licence.
