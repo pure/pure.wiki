@@ -15,7 +15,7 @@ h3. Links
 * [[What is PURE and why?]]
 * "News":http://beebole.com/blog/
 * "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
-* "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
+* "Download":http://github.com/pure/pure/downloads/master
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]</div>
 
