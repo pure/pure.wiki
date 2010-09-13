@@ -43,10 +43,12 @@ If you want to achieve true unobtrusivity, or need full control over the transfo
 
 h2. PURE Methods
 
-* [[ pure.autoRender|pure.autoRender method ]]: transform your HTML from JSON data automatically
-* [[ pure.render|pure.render method ]]: transform your HTML from JSON data with directives
-* [[ pure.map|pure.map method ]]: apply directives to your HTML
-* [[ pure.compile|pure.compile method ]]: compile your HTML to a JS function
+<table>
+<tr><td>[[ pure.autoRender|pure.autoRender method ]]</td><td>Transform your HTML from JSON data automatically</td></tr>
+<tr><td>[[ pure.render|pure.render method ]]</td><td>Transform your HTML from JSON data with directives</td></tr>
+<tr><td>[[ pure.map|pure.map method ]]</td><td>Apply directives to your HTML</td></tr>
+<tr><td>[[ pure.compile|pure.compile method ]]</td><td>Compile your HTML to a JS function</td></tr>
+</table>
 
 h2. PURE as a jQuery plugin
 
