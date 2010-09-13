@@ -103,7 +103,7 @@ Here is the regexp and the replacer string I used in my text editor to make the 
 <b>replace by</b>: @$2$3$4</i>
 
 <br/>
-h3. What's next?
+<h3>What's next?</h3>
 
 New features will be implemented in version 2 only.<br />Only serious bugs will be corrected in version 1 if they occur.
 
