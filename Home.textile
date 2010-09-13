@@ -19,9 +19,8 @@ h3. Links
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]</div>
 
-<p>&nbsp;</p>
 
-<div style="clear:left">
+<p>&nbsp;</p>
 
 h2. Get started with some examples
 
