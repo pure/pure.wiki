@@ -53,7 +53,7 @@ h2. PURE Methods
 h2. PURE as a jQuery plugin
 
 <table>
-<tr><td>[jQuery.autoRender]]</td><td>Transform your HTML from JSON data automatically</td></tr>
+<tr><td>[[jQuery.autoRender]]</td><td>Transform your HTML from JSON data automatically</td></tr>
 <tr><td>[[jQuery.render]]</td><td>Transform your HTML from JSON data with directives</td></tr>
 <tr><td>[[jQuery.mapDirective]]</td><td>Apply directives to your HTML</td></tr>
 <tr><td>[[jQuery.compile]]</td><td>Compile your HTML to a JS function</td></tr>
