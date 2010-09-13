@@ -11,11 +11,11 @@ h2. About PURE
 * "Support":http://beebole.lighthouseapp.com/projects/16663-pure
 * [[Project Team]]
 
-h2. Get started with some simple examples
+h2. Get started with some examples
 
-* Basic - hello who?
-* Iteration
-* Attributes
+* [[Basic - hello who?]]
+* [[Iteration]]
+* [[Attributes]]
 
 h2. Get more control with Directives
 
