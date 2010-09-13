@@ -1,4 +1,3 @@
-<div style="float:right;"><br /><ul><li style="color:#C00">"Download the version 2":http://github.com/pure/pure/zipball/version2<li style="color:#C00">"See some running examples":http://beebole.com/pure/version2</ul></div>
 <h2>Key improvements of the version 2</h2>
 <br />
 
