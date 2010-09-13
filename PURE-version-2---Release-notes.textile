@@ -31,6 +31,7 @@ The same loop in version 2 looks like:
         'input[class]': 'field_#{name}'
     }
 }</code></pre><i>As a side effect, you need to review your selectors within a loop as they are now nested.<br />As above,  'td.magnesiaField input[class]' becomes 'input[class]'</i>
+
 <br />
 Another example in version 1:
 <pre><code>'th.magnesiaField': ['field <- fields', 'field']</code></pre>
