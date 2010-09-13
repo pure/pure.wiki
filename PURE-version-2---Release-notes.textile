@@ -18,7 +18,7 @@
 
 <h2>How to upgrade your existing templates / directives</h2>
 
-<h3>Loops</h3>
+<h3>Loops with directive</h3>
 A loop in version 1 was like:
 <pre><code>'td.magnesiaField': 'field <- fields',
 'td.magnesiaField input[class]': 'field_#{name}'</code></pre>
