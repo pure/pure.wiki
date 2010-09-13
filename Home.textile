@@ -59,6 +59,8 @@ h2. PURE as a jQuery plugin
 <tr><td>[[jQuery.compile]]</td><td>Compile your HTML to a JS function</td></tr>
 </table>
 
+The "jQuery plugin":http://plugins.jquery.com/project/PURE page.
+
 h2. PURE as a rendering engine for your JS framework
 
 If you know well DomAssistant, Dojo, Mootools, Prototype, YUI, ...<br />
