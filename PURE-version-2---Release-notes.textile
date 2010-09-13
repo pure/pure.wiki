@@ -44,6 +44,22 @@ Looks in version 2 like:
 <i>The '.' notation indicate the current node</i>
 
 <br/>
+<h3>Selector syntax change for attribute</h3>
+
+In version 1, the notation to select an attribute was for instance 'a[href]' : ...
+
+The new notation is 'a@href' : ...
+
+For 2 reasons:
+* the [...] notation is used in the W3C standard selector syntax and was then impossible to use in PURE
+* it is now the same as the autoRender notation 
+
+<i>Note:<br/>
+Here is the regexp and the replacer string I used in my text editor to make the change to our app. HTH.<br/>
+<b>find</b> :  (\[([^\]\n]+)\])(\+)?(\'|\") <br/>
+<b>replace by</b>: @$2$3$4</i>
+
+<br/>
 <h3>The $p.compile function does not store anymore the compiled function</h3>
 
 The following command:
@@ -85,22 +101,6 @@ The directive must be now:
 }</code></pre>
 
 <i>The leading space needs to be set manually by the directive.</i>
-
-<br/>
-<h3>Selector syntax change for attribute</h3>
-
-In version 1, the notation to select an attribute was for instance 'a[href]' : ...
-
-The new notation is 'a@href' : ...
-
-For 2 reasons:
-* the [...] notation is used in the W3C standard selector syntax and was then impossible to use in PURE
-* it is now the same as the autoRender notation 
-
-<i>Note:<br/>
-Here is the regexp and the replacer string I used in my text editor to make the change to our app. HTH.<br/>
-<b>find</b> :  (\[([^\]\n]+)\])(\+)?(\'|\") <br/>
-<b>replace by</b>: @$2$3$4</i>
 
 <br/>
 <h3>What's next?</h3>
