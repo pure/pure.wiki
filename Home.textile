@@ -35,26 +35,25 @@ The auto-rendering capabilities or PURE are shown here.<br />By following some c
 h2. Get more control with Directives
 
 If you want to achieve true unobtrusivity, or need full control over the transformation, directives are here for you.
-* What is a directive?
-* Type of directive: string, array, function
-* The <- notation
+* [[What is a directive ?]]
+* [[The <- notation: for iteration]]
 * [[The 'context' notation]]
-* attach events
-* append/prepend with the + notation
+* [[The + notation to append/prepend values]]
+* [[Attach events to your HTML]]
 
 h2. PURE Methods
 
-* pure.autoRender(html, context, [ directive ] ) -> return an html string
-* pure.render(html, context, directive) -> return html string
-* pure.map(directive, html, noClone) -> return html node with pure:abc attributes
-* pure.compile(html, fName, context, noEval) -> return the js source, and build the $p.$f [ fName ] function
+* [[pure.autoRender]]
+* [[pure.render]]
+* [[pure.map]]
+* [[pure.compile]]
 
 h2. PURE as a jQuery plugin
 
-* $(...).autoRender(context [ , directives, template ] )
-* $(...).render(context, directives)
-* $(...).compile(fName, directives)
-* $(...).$pMap(directives, html)
+* [[jQuery.autoRender]]
+* [[jQuery.render]]
+* [[jQuery.mapDirective]]
+* [[jQuery.compile]]
 
 h2. PURE as a Mootools, prototype,... rendering engine
 
