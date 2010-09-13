@@ -13,7 +13,7 @@ h2. About PURE
 
 h2. Get started with some examples
 
-* [[Basic - hello who?]]
+* [[Basic - Hello Who?]]
 * [[Iteration]]
 * [[Attributes]]
 
