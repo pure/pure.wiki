@@ -1,10 +1,10 @@
 <div style="float:right;"><br /><ul><li style="color:#C00">"Download the version 2":http://github.com/pure/pure/zipball/version2<li style="color:#C00">"See some running examples":http://beebole.com/pure/version2</ul></div>
-<h2>Improvements of the version 2</h2>
+<h2>Key improvements of the version 2</h2>
 <br />
 
 * ~8k when packed (35% less)
 * Plugin architecture. Extend PURE to fit your needs or use an existing plugin (ok, none available yet ;)
-* No more inside eval / new Function(...). Less possible side effects
+* No more inside eval / new Function(). Less possible side effects and improved compile response time.
 * more verbose error checks for easier debugging of templates and directive
 * Added support for dojo, Sly and standalone mode(dojo, domAssistant, jQuery, Mootools, Prototype, Sizzle and Sly are ok)
 * All nested loops levels available within a function directive
@@ -13,10 +13,12 @@
 
 <h2>Some sad news...</h2>
 
-* no more JS generation runtime string
-* not fully compatible with the previous directive notation
+* no more getRuntime generation
+* not fully compatible with the previous directive notation (old code will probably break)
 
 <h2>How to upgrade your existing templates / directives</h2>
+
+The upgrade can be a little boring but not traumatic. We set ourselves as the ginea pigs for the upgrade and it took us an half hour to migrate our PURE based app with 50+ templates and directives.<br />Here below are the main issues you may face while upgrading.
 
 <h3>Loops with directive</h3>
 A loop in version 1 was like:
@@ -28,8 +30,8 @@ The same loop in version 2 looks like:
     'field <- fields':{
         'input[class]': 'field_#{name}'
     }
-}</code></pre>
-
+}</code></pre><i>As a side effect, you need to review your selectors within a loop as they are now nested.<br />As above,  'td.magnesiaField input[class]' becomes 'input[class]'</i>
+<br />
 Another example in version 1:
 <pre><code>'th.magnesiaField': ['field <- fields', 'field']</code></pre>
 Looks in version 2 like:
@@ -40,11 +42,21 @@ Looks in version 2 like:
 }</code></pre>
 <i>The '.' notation indicate the current node</i>
 
+<br/>
 <h3>The $p.compile function does not store anymore the compiled function</h3>
-$p.compile was saving a function in $p.compiledFunctions[templateName].compiled
 
-Now $p.compile returns the JS function that represent your HTML compiled. Then you can choose to store or not the way you want.
+The following command:
+<pre><code>myDiv.compile( 'templateName', directive )</code></pre>Did compile and store a JS function in $p the object.
 
+Then it was possible to re-use it by passing the name reference to the render function:
+<pre><code> myDiv.render( data, 'templateName' )</code></pre>Now $p.compile returns the JS function that represent your compiled HTML. 
+
+You can then choose to store it the way you want, for instance:<pre><code>var myTemplate = myDiv.compile( directive )</code></pre>
+
+To re-use a compiled template you pass directly the function to render(...) and not anymore a template name.
+<pre><code> myDiv.render( data, myTemplate )</code></pre>
+
+<br/>
 <h3>Watch the [class] attribute in your directive</h3>
 There is no more leading space added automatically to the class attribute.
 
@@ -72,3 +84,10 @@ The directive must be now:
 }</code></pre>
 
 <i>The leading space needs to be set manually by the directive.</i>
+
+h3. What's coming?
+
+No new functionality will be added to the version 1 anymore (serious bugs will be corrected if they occur)
+
+In the coming weeks the wiki pages will be updated with a new documentation.<br />
+And the version2 branch will become the master branch.
