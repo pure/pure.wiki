@@ -19,7 +19,7 @@ h3. 1. Start an HTML page
 
 h3. 2. Load the JS files
 
-Your favorite JS library: dojo, domassistant, jquery, mootools, prototype, sizzle, sly ( why ? )<br />
+Your favorite JS library: dojo, domassistant, jquery, mootools, prototype, sizzle, sly<br />
 And pure.js
 
 <pre style="margin:0 !important;border:none !important"><code><html>
