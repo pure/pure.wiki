@@ -15,7 +15,7 @@ If you get data as JSON services and want to render your HTML on the browser, PU
 h3. Links
 
 * [[What is PURE and why?]]
-* "News":http://beebole.com/blog/
+* "News":http://beebole.com/blog/category/pure/
 * "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
 * "*{color:red}Download*":http://github.com/pure/pure/downloads/master
 * "Bug reports":http://beebole.lighthouseapp.com/projects/16663-pure
