@@ -20,6 +20,16 @@
 
 The upgrade can be a little boring but not traumatic. We have set ourselves as the ginea pigs for the upgrade and it took us an half hour to migrate our PURE based app with 50+ templates and directives.<br />Here below are the main issues you may face while upgrading.
 
+<h3>Loops with autoRender</h3>
+If the template is:
+<pre><code><ul> <li></li> </ul></code></pre>
+
+The following was working in version 1.
+<pre><code>$('li').autoRender(data)</code></pre>
+
+In version 2 the repeated node needs a parent, you need to use a parent as the template root.
+<pre><code>$('ul').autoRender(data)</code></pre>
+
 <h3>Loops with directive</h3>
 A loop in version 1 was like:
 <pre><code>'td': 'field <- fields',
