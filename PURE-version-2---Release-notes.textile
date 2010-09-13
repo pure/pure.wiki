@@ -27,75 +27,58 @@
 There is no more leading space added automatically to the class attribute.
 
 i.e: If we have an li element with a class class="my-list"
-<pre>
+
 <code>
 <li class="my-list"></li>
 </code>
-</pre>
 
 The directive:
 <pre>
-<code>
 'li[class]':function(arg){
     return arg.pos % 2 === 0 ? 'even' : 'odd';
 }
-</code>
 </pre>
 Gives in version 1:
 <pre>
-<code>
 class="my-list odd"
-</code>
 </pre>
 And in version 2:
 <pre>
-<code>
 class="my-listodd"
-</code>
 </pre>
 
 The directive must be now:
 <pre>
-<code>
 'li[class]':function(arg){
     return arg.pos % 2 === 0 ? ' even' : ' odd';
 }
-</code>
 </pre>
 <i>The leading space needs to be set manually by the directive.</i>
 <h3>Loops</h3>
 A loop in version 1 was like:
 <pre>
-<code>
 'td.magnesiaField': 'field <- fields',
 'td.magnesiaField input[class]': 'field_#{name}'
-</code>
 </pre>
 The same loop in version 2 looks like:
 <pre>
-<code>
 'td.magnesiaField':{
     'field <- fields':{
         'input[class]': 'field_#{name}'
     }
 }
-</code>
 </pre>
 
 Another example in version 1:
 <pre>
-<code>
 'th.magnesiaField': ['field <- fields', 'field']  
-</code>
 </pre>
 Looks in version 2 like:
 <pre>
-<code>
 'th.magnesiaField':{
     'field <- fields':{
         '.' : 'field'
     }
 }
-</code>
 </pre>
 <i>The '.' notation indicate the current node</i>
