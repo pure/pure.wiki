@@ -86,6 +86,23 @@ The directive must be now:
 
 <i>The leading space needs to be set manually by the directive.</i>
 
+<br/>
+h3. Selector syntax change for attribute
+
+The notation to select an attribute was in version 1 i.e: 'a[href]': ...
+
+The new notation is a@href
+
+For 2 reasons:
+* the [...] notation is used in the W3C standard selector syntax and was then impossible to use in PURE
+* it is now the same as the autoRender notation 
+
+<i>Note:<br/>
+Here is the regexp and the replacer string I used in my text editor to make the change to our app. HTH.<br/>
+<b>find</b> :  (\[([^\]\n]+)\])(\+)?(\'|\") <br/>
+<b>replace by</b>: @$2$3$4</i>
+
+<br/>
 h3. What's next?
 
 New features will be implemented in version 2 only.<br />Only serious bugs will be corrected in version 1 if they occur.
