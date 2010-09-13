@@ -1,88 +1,112 @@
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script>
-<script type="text/javascript">
-var pageTracker = _gat._getTracker("UA-4120288-12");
-pageTracker._initData();
-pageTracker._trackPageview();
-</script>
-<link rel="stylesheet" href="http://beebole.com/pure/gitHubWiki/docs/css/white.css">
-
-<div style="margin-bottom:1em;padding:1em;background:#DFD;border:solid 1px #090;color:#090;font-size:1.2em">PURE version 2 is out for trial. Your <a href="http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine/browse_thread/thread/cd20df69973c2edf">feedback</a> is welcome.<br /><a href="http://github.com/pure/pure/zipball/version2">Download</a> - <a href="http://wiki.github.com/pure/pure/pure-version-2-release-notes">Release Notes</a><br /></div>
-
 h1. PURE Unbobtrusive Rendering Engine
 
-<div style="float:left;width:75%">
-<div class="demo"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data<br /><br />
+<div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data<br /><br />
 The representation (HTML) and the logic (JS) remain <b>totally separated</b></big>
 <p>[[Unobtrusive...Really?]]</p>
 </div>
 <p>We started PURE for an internal project. As we found it was a quite new and refreshing way of building web pages, "we decided to put it open source":http://beebole.com/blog/2008/07/31/generate-html-from-a-json-without-any-template-but-html-and-javascript/.</p>
 If you get data as JSON services and want to render your HTML on the browser, PURE will certainly help you.<br /><br />
 "Some more information here...":http://github.com/pure/pure/wikis/what-is-pure-and-why
-</div><div style="float:right;width:20%;vertical-align:text-top">
 
-h3. Links
+h1. Get Started
 
-* [[What is PURE and why?]]
-* "News":http://beebole.com/blog/category/pure/
-* "Discussion Group":http://groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
-* "*{color:red}Download*":http://github.com/pure/pure/zipball/master
-* "Bug reports":http://github.com/pure/pure/issues
-* [[Project Team]]
-* [[ *{color:red}Tips*|Tips ]]</div>
+h3. 1. Start an HTML page
 
-<div style="clear:left">
+<pre><code><html>
+  <head />
+  <body />
+</html></code></pre>
 
-<p>&nbsp;</p>
+h3. 2. Load the JS files
 
-h2. Get started with some examples
+Your favorite JS library: dojo, domassistant, jquery, mootools, prototype, sizzle, sly ( why ? )<br />
+And pure.js
 
-</div>
+<pre style="margin:0 !important;border:none !important"><code><html>
+  <head></code></pre><pre style="margin:0 !important;border:none !important"><code style="color:#F00 !important">    <script src="jquery.js"></script>
+    <script src="pure.js"></script></code></pre><pre style="margin:0 !important;border:none !important"><code>  </head>
 
-The auto-rendering capabilities of PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
-* [[Basic - Hello Who?]]
-* [[Iteration]]
-* [[Iteration and Attributes]]
+  <body />
+</html></code></pre>
 
-h2. Get more control with Directives
 
-If you want to achieve true unobtrusivity, or need full control over the transformation, directives are here for you.
-* [[What is a directive ?]]
-* "The &lt;- notation: for iteration":http://wiki.github.com/pure/pure/the-notation-for-iteration
-* "The ruby like #&#123; ... &#125; notation to mix strings and variables":http://wiki.github.com/pure/pure/the-ruby-like-notation-to-mix-strings-and-variables
-* [[The 'context' notation]]
-* [[The + notation to append/prepend values]]
-* [[Javascript functions as directives]]
-* [[Call your template recursively]]
+h3. 3. Add the HTML template
 
-h2. PURE Methods
+<pre style="margin:0 !important;border:none !important"><code><html>
+  <head>
+    <script src="jquery.js"></script>
+    <script src="pure.js"></script>
+  </head>
 
-<table>
-<tr><td>[[ pure.autoRender|pure.autoRender method ]]</td><td>Transform your HTML from JSON data automatically</td></tr>
-<tr><td>[[ pure.render|pure.render method ]]</td><td>Transform your HTML from JSON data with directives</td></tr>
-<tr><td>[[ pure.map|pure.map method ]]</td><td>Apply directives to your HTML</td></tr>
-<tr><td>[[ pure.compile|pure.compile method ]]</td><td>Compile your HTML to a JS function</td></tr>
-</table>
+  <body></code></pre><pre style="margin:0 !important;border:none !important"><code style="color:#F00 !important">    <div class="who"></div></code></pre><pre style="margin:0 !important;border:none !important"><code>  </body>
+</html></code></pre>
 
-h2. PURE as a jQuery plugin
+h3. 4. Fetch the data
 
-<table>
-<tr><td>[[jQuery.autoRender]]</td><td>Transform your HTML from JSON data automatically</td></tr>
-<tr><td>[[jQuery.render]]</td><td>Transform your HTML from JSON data with directives</td></tr>
-<tr><td>[[jQuery.mapDirective]]</td><td>Apply directives to your HTML</td></tr>
-<tr><td>[[jQuery.compile]]</td><td>Compile your HTML to a JS function</td></tr>
-</table>
+<pre style="margin:0 !important;border:none !important"><code><html>
 
-The "jQuery plugin":http://plugins.jquery.com/project/PURE page.
+  <head>
+    <script src="jquery.js"></script>
+    <script src="pure.js"></script>
+  </head>
 
-h2. PURE as a rendering engine for your JS framework
+  <body>
+    <div class="who"></div></code></pre><pre style="margin:0 !important;border:none !important"><code style="color:#F00 !important">    <script>
+      var data = {who:'Hello Wrrrld!'};
+    </script></code></pre><pre style="margin:0 !important;border:none !important"><code>  </body>
+</html></code></pre>
 
-If you know Dojo, YUI, or other libraries...<br />
-Please collaborate on this. Only 10 lines of codes are needed.<br />Have a look at the file pure.js and look how it was done for jQuery, DOMAssistant, Mootools, Prototype, and Sizzle<br />
-Any library that has selector functionality could work with PURE.
+h3. 5. Run PURE and transform the JSON in HTML
 
+<pre style="margin:0 !important;border:none !important"><code><html>
+  <head>
+    <script src="jquery.js"></script>
+    <script src="pure.js"></script>
+  </head>
+
+  <body>
+    <div class="who"></div>
+
+    <script>
+      var data = {who:'world'};</code></pre><pre style="margin:0 !important;border:none !important"><code style="color:#F00 !important">     $('div.who').autoRender(data);</code></pre><pre style="margin:0 !important;border:none !important"><code>
+    </script>
+  </body>
+</html></code></pre>
+
+<i>It means: take "div.who" and auto-render it with "data"</i>
+
+h3. 6. The HTML result
+
+The template:
+<code>
+<div class="who"></div>
+</code>
+
+became:
+
+<code>
+<div class="who">Hello Wrrrld!</div>
+</code>
+
+h1. Learn More
+
+h3. Automatic mode
+
+By following some conventions with the CLASS attribute, PURE matches the HTML and the data automatically.<br />
+
+# [[Auto - Rendering]]
+# [[Auto - Iteration]]
+# [[Auto - Attributes]]
+
+h3. Manual mode, using directives
+
+If you want more control over the transformation and a total separation between the HTML and JS, use [[directives|What is a directive]].
+
+# [[Rendering with directives]]
+# [[Iteration with directives]]
+# [[ Using JS functions with directives|Using JS functions with directives ]]
+
+h1. Complete API description
 <p>&nbsp;</p>
 
 <h3>COPYRIGHT</h3>
