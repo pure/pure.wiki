@@ -3,7 +3,8 @@ h1()>{color:red}. Under Heavy Construction... Right Now!
 h1. PURE Unbobtrusive Rendering Engine
 
 <div style="float:left;width:75%">
-<big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data.<br />
+<big>pure.render(myDiv, myData);<br />
+A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data.<br />
 <b>The representation and the logic are totally separated</b>.<br /></big>
 <p>We started PURE for an internal project, and as we found it was a quite new and refreshing way of building web pages, "we decided to put it open source":http://beebole.com/blog/2008/07/31/generate-html-from-a-json-without-any-template-but-html-and-javascript/.</p>
 If you get data as JSON services and want to render your HTML on the browser, PURE will certainly help you.<br /><br />
@@ -27,7 +28,7 @@ h2. Get started with some examples
 
 </div>
 
-The auto-rendering capabilities or PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
+The auto-rendering capabilities of PURE are shown here.<br />By following some conventions on class names, PURE matches the HTML and the data automatically.<br />
 * [[Basic - Hello Who?]]
 * [[Iteration]]
 * [[Iteration and Attributes]]
