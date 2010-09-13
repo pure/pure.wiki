@@ -9,6 +9,8 @@ pageTracker._trackPageview();
 </script>
 <link rel="stylesheet" href="http://beebole.com/pure/gitHubWiki/docs/css/white.css">
 
+<div style="margin-bottom:1em;padding:1em;background:#DFD;border:solid 1px #090;color:#090;font-size:1.2em">PURE version 2 is out for trial. Your feedback is welcome.<br /><a href="http://github.com/pure/pure/zipball/version2">Download</a> - <a href="http://wiki.github.com/pure/pure/pure-version-2-release-notes">Release Notes</a><br /></div>
+
 h1. PURE Unbobtrusive Rendering Engine
 
 <div style="float:left;width:75%">
