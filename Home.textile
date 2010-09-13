@@ -6,11 +6,11 @@ h2. About PURE
 
 * [[What is PURE and why?]]
 * Links 
-** news
-** discussion group
-** download
-** support
-* Project Team
+** "News":http://beebole.com/blog/
+** "Discussion Group":groups.google.com/group/Pure-Unobtrusive-Rendering-Engine
+** "Download (look for the last stable revision or take the master)":http://github.com/pure/pure/downloads/master
+** "Support":http://beebole.lighthouseapp.com/projects/16663-pure
+* [[Project Team]]
 
 h2. Auto-pilot mode: match the data and the HTML automatically
 
