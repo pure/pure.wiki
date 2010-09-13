@@ -65,6 +65,7 @@ If you know well DomAssistant, Dojo, Mootools, Prototype, YUI, ...<br />
 Please collaborate on this. Only 10 lines of codes are needed.<br />Some embryonic code exists at the bottom of pure.js<br />
 All the libraries that have a selector functionality could work with PURE.
 
+<p>&nbsp;</p>
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
