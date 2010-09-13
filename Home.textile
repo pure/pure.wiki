@@ -1,9 +1,9 @@
 h1. PURE Unbobtrusive Rendering Engine
 
-<div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data ( "Why ?":http://github.com/pure/pure/wikis/what-is-pure-and-why )
+<div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;"><big>A simple and <b>ultra-fast</b> templating tool to generate <b>HTML from JSON</b> data ( "why ?":http://github.com/pure/pure/wikis/what-is-pure-and-why )
 
 The representation (HTML) and the logic (JS) remain <b>totally separated</b> ( "really?":http://wiki.github.com/pure/pure/what-is-pure-and-why )</big></div>
-<div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;margin:.5em 0 1em; font-size:1.6em;text-align:center;"><a style="color:#090" href="http://beebole.com/pure/version2">See a demo</a></div>
+<div style="padding:10px;margin:2em 0 1em; font-size:1.6em;text-align:center;"><a style="color:#090" href="http://beebole.com/pure/version2">See a demo</a></div>
 
 h1. Get Started
 
