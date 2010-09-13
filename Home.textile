@@ -13,11 +13,13 @@ h2. About PURE
 * Project Team
 
 h2. Auto-pilot mode: match the data and the HTML automatically
+
 * Basic - hello who?
 * Iteration
 * Attributes
 
 h2. Get more control with Directives
+
 * What is a directive?
 * Type of directive: string, array, function
 * The <- notation
@@ -26,18 +28,21 @@ h2. Get more control with Directives
 * append/prepend with the + notation
 
 h2. PURE Methods
+
 * pure.autoRender(html, context, [ directive ] ) -> return an html string
 * pure.render(html, context, directive) -> return html string
 * pure.map(directive, html, noClone) -> return html node with pure:abc attributes
 * pure.compile(html, fName, context, noEval) -> return the js source, and build the $p.$f [ fName ] function
 
 h2. PURE as a jQuery plugin
+
 * $(...).autoRender(context [ , directives, template ] )
 * $(...).render(context, directives)
 * $(...).compile(fName, directives)
 * $(...).$pMap(directives, html)
 
 h2. PURE as a Mootools, prototype,... rendering engine
+
 Please collaborate
 
 
