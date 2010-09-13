@@ -18,11 +18,12 @@ Technical documentation: <a href="http://code.google.com/p/pure/w/list">http://c
 <li>Can be used as a jQuery plugin.</li>
 <li>Open Source, and released under the MIT License. It means you can use it and modify it as much as you want and where you want.</li>
 </ul>
-<h3>PROJECT TEAM - info@beebole.com</h3>
+<h3>PROJECT TEAM</h3>
 Mic Cvilic<br />
 Hughes Waroquier<br />
 Yves Hiernaux<br />
-guest: Seb Cvilic 
+guest: Seb Cvilic<br />
+Contact: <a href="mailto://info@beebole.com">info@beebole.com</a>
 
 <h3>COPYRIGHT</h3>
 Copyright (C) 2008 Michael Cvilic - BeeBole.  All Rights Reserved
