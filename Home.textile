@@ -1,4 +1,4 @@
-h1. PURE Unbobtrusive Rendering Engine
+h1. PURE Unobtrusive Rendering Engine
 
 <p>&nbsp;</p>
 
