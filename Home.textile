@@ -2,23 +2,11 @@ h1. PURE Unobtrusive Rendering Engine
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>
-
 <div style="background-color:#DDEEFF;border:1px solid #CCCCCC;padding:10px;">
-<big>The documentation has been moved to the <a href="http://beebole.com/pure/documentation/">PURE website</a></big>
+<big>The documentation has been moved to the <a href="https://pure-js.com/">pure.js website</a></big>
 </div>
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-Copyright (C) 2010 Michael Cvilic - BeeBole.  All Rights Reserved
+Copyright (C) 2018 Michael Cvilic - BeeBole.  All Rights Reserved
 PURE is an Open Source Software. You can use, redistribute  and/or modify it under the terms of the MIT Licence.
